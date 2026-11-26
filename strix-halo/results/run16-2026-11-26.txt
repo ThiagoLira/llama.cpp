@@ -1,0 +1,62 @@
+=== RUN16 15:03:22 Power:   AC TDP:     70W (PL1) / 86W (PL2) / 86W (PL3) 
+##### 15:03:22 S1 extra=[n_max 7 ] bat=Charging/51% platform=performance
+READY pid=64389 after 20s bin=~/repos/strix-llama.cpp/build/bin/llama-server extra=[-ub 2048 -b 2048 --spec-draft-n-max 7]
+S1             rewrite  tg_med= 64.22  runs=[66.9, 61.5]  acc=['0.970', '0.973']  n_gen=[378, 378]  pp=[468, 530] n_pp=340 sha=['91c6607f', '91c6607f']
+S1             novel    tg_med= 43.64  runs=[43.1, 44.2]  acc=['0.843', '0.851']  n_gen=[384, 384]  pp=[196, 206] n_pp=73 sha=['71b54bed', '71b54bed']
+S1-pp          pp n=3445 med=  914.2  runs=[890, 938]
+S1-ctx60000    rewrite  tg_med= 55.48  runs=[55.5]  acc=['0.952']  n_gen=[256]  pp=[926] n_pp=59342 sha=['045e870c']
+S1-ctx60000    novel    tg_med= 38.18  runs=[38.2]  acc=['0.815']  n_gen=[256]  pp=[864] n_pp=59075 sha=['b3296619']
+S1 rss_gb=2.2
+##### 15:06:47 S2 extra=[n_max 7 ] bat=Charging/50% platform=performance
+READY pid=68754 after 21s bin=~/repos/strix-llama.cpp-1126/build/bin/llama-server extra=[-ub 2048 -b 2048 --spec-draft-n-max 7]
+S2             rewrite  tg_med= 64.87  runs=[64.3, 65.4]  acc=['0.982', '0.982']  n_gen=[378, 378]  pp=[234, 502] n_pp=340 sha=['91c6607f', '91c6607f']
+S2             novel    tg_med= 46.27  runs=[45.9, 46.7]  acc=['0.847', '0.847']  n_gen=[384, 384]  pp=[210, 211] n_pp=73 sha=['71b54bed', '71b54bed']
+S2-pp          pp n=3445 med=  909.9  runs=[905, 915]
+S2-ctx60000    rewrite  tg_med= 56.82  runs=[56.8]  acc=['0.956']  n_gen=[256]  pp=[936] n_pp=59342 sha=['045e870c']
+S2-ctx60000    novel    tg_med= 38.66  runs=[38.7]  acc=['0.800']  n_gen=[256]  pp=[936] n_pp=59075 sha=['5759c2c0']
+S2 rss_gb=3.1
+##### 15:10:07 P extra=[n_max 7 ] bat=Charging/50% platform=performance
+READY pid=72561 after 22s bin=~/repos/strix-llama.cpp-1126p/build/bin/llama-server extra=[-ub 2048 -b 2048 --spec-draft-n-max 7]
+P              rewrite  tg_med= 64.00  runs=[63.6, 64.3]  acc=['0.985', '0.985']  n_gen=[378, 378]  pp=[180, 513] n_pp=340 sha=['91c6607f', '91c6607f']
+P              novel    tg_med= 46.22  runs=[45.8, 46.6]  acc=['0.846', '0.846']  n_gen=[384, 384]  pp=[207, 205] n_pp=73 sha=['71b54bed', '71b54bed']
+P-pp           pp n=3445 med= 1032.0  runs=[1035, 1029]
+P-ctx60000     rewrite  tg_med= 57.29  runs=[57.3]  acc=['0.961']  n_gen=[256]  pp=[1078] n_pp=59342 sha=['2dc30b10']
+P-ctx60000     novel    tg_med= 38.41  runs=[38.4]  acc=['0.783']  n_gen=[256]  pp=[1074] n_pp=59075 sha=['11608d54']
+P rss_gb=3.0
+##### 15:13:12 S2-n8 extra=[n_max 8 ] bat=Charging/50% platform=performance
+READY pid=76321 after 21s bin=~/repos/strix-llama.cpp-1126/build/bin/llama-server extra=[-ub 2048 -b 2048 --spec-draft-n-max 8]
+S2-n8          rewrite  tg_med= 55.28  runs=[54.3, 56.3]  acc=['0.957', '0.957']  n_gen=[378, 378]  pp=[243, 496] n_pp=340 sha=['91c6607f', '91c6607f']
+S2-n8          novel    tg_med= 44.12  runs=[43.8, 44.5]  acc=['0.852', '0.852']  n_gen=[384, 384]  pp=[203, 215] n_pp=73 sha=['4a435745', '4a435745']
+S2-n8-pp       pp n=3445 med=  912.1  runs=[912, 912]
+S2-n8 rss_gb=1.5
+##### 15:14:17 P-n8 extra=[n_max 8 ] bat=Charging/50% platform=performance
+READY pid=76948 after 21s bin=~/repos/strix-llama.cpp-1126p/build/bin/llama-server extra=[-ub 2048 -b 2048 --spec-draft-n-max 8]
+P-n8           rewrite  tg_med= 57.88  runs=[56.2, 59.6]  acc=['0.957', '0.957']  n_gen=[378, 378]  pp=[180, 525] n_pp=340 sha=['91c6607f', '91c6607f']
+P-n8           novel    tg_med= 44.42  runs=[44.0, 44.8]  acc=['0.812', '0.812']  n_gen=[384, 384]  pp=[206, 210] n_pp=73 sha=['496bf032', '496bf032']
+P-n8-pp        pp n=3445 med= 1047.1  runs=[1052, 1042]
+P-n8 rss_gb=1.5
+##### 15:15:21 P-n10 extra=[n_max 10 ] bat=Charging/50% platform=performance
+READY pid=77563 after 21s bin=~/repos/strix-llama.cpp-1126p/build/bin/llama-server extra=[-ub 2048 -b 2048 --spec-draft-n-max 10]
+P-n10          rewrite  tg_med= 56.30  runs=[53.2, 59.4]  acc=['0.896', '0.896']  n_gen=[378, 378]  pp=[186, 521] n_pp=340 sha=['91c6607f', '91c6607f']
+P-n10          novel    tg_med= 42.33  runs=[43.6, 41.1]  acc=['0.783', '0.783']  n_gen=[384, 384]  pp=[209, 217] n_pp=73 sha=['bd8bef70', 'bd8bef70']
+P-n10-pp       pp n=3445 med=  868.1  runs=[842, 894]
+P-n10 rss_gb=1.5
+##### 15:16:28 P-n12 extra=[n_max 12 ] bat=Charging/51% platform=performance
+READY pid=78682 after 26s bin=~/repos/strix-llama.cpp-1126p/build/bin/llama-server extra=[-ub 2048 -b 2048 --spec-draft-n-max 12]
+P-n12          rewrite  tg_med= 53.02  runs=[46.9, 59.1]  acc=['0.892', '0.892']  n_gen=[378, 378]  pp=[136, 511] n_pp=340 sha=['91c6607f', '91c6607f']
+P-n12          novel    tg_med= 45.17  runs=[44.8, 45.5]  acc=['0.794', '0.794']  n_gen=[384, 384]  pp=[202, 205] n_pp=73 sha=['f12a28f2', 'f12a28f2']
+P-n12-pp       pp n=3445 med= 1006.2  runs=[1011, 1002]
+P-n12 rss_gb=1.5
+##### 15:17:39 P-shared extra=[n_max 7 ] bat=Charging/50% platform=performance
+READY pid=81368 after 22s bin=~/repos/strix-llama.cpp-1126p/build/bin/llama-server extra=[-ub 2048 -b 2048 --spec-draft-n-max 7]
+P-shared       rewrite  tg_med= 61.47  runs=[60.1, 62.8]  acc=['0.976', '0.976']  n_gen=[378, 378]  pp=[182, 538] n_pp=340 sha=['91c6607f', '91c6607f']
+P-shared       novel    tg_med= 41.84  runs=[43.0, 40.7]  acc=['0.849', '0.849']  n_gen=[384, 384]  pp=[210, 195] n_pp=73 sha=['71b54bed', '71b54bed']
+P-shared-pp    pp n=3445 med=  822.0  runs=[794, 850]
+P-shared rss_gb=1.4
+##### 15:18:47 S1-again extra=[n_max 7 ] bat=Charging/50% platform=performance
+READY pid=97998 after 27s bin=~/repos/strix-llama.cpp/build/bin/llama-server extra=[-ub 2048 -b 2048 --spec-draft-n-max 7]
+S1-again       rewrite  tg_med= 57.76  runs=[58.1, 57.4]  acc=['0.970', '0.973']  n_gen=[378, 378]  pp=[343, 428] n_pp=340 sha=['91c6607f', '91c6607f']
+S1-again       novel    tg_med= 40.92  runs=[39.8, 42.0]  acc=['0.843', '0.851']  n_gen=[384, 384]  pp=[137, 189] n_pp=73 sha=['71b54bed', '71b54bed']
+S1-again-pp    pp n=3445 med=  715.6  runs=[682, 749]
+S1-again rss_gb=1.7
+=== RUN16 DONE 15:20:32
